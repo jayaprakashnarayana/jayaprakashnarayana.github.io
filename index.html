@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JayaPrakashNarayana Naguboina — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">Jay<span class="accent">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">JayaPrakash</span><br />
+        <span class="hero-subtitle-line">Narayana Naguboina</span>
+      </h1>
+      <p class="hero-desc">
+        A passionate developer crafting elegant solutions to complex problems. 
+        I build things that live on the internet — clean, fast, and purposeful.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll to explore</span>
+        <i class="fas fa-arrow-down bounce"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">01 / About</span>
+        <h2 class="section-title">The Person Behind the Code</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-avatar">
+          <div class="avatar-frame">
+            <div class="avatar-initials">JP</div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-ring ring-2"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">3+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">20+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Dedication</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p>
+            I'm <strong>JayaPrakashNarayana Naguboina</strong> — a developer with a love for clean architecture, 
+            thoughtful UI, and code that actually makes sense six months later.
+          </p>
+          <p>
+            When I'm not pushing commits, I'm exploring new technologies, 
+            contributing to open source, or obsessing over performance optimizations that 
+            probably only I will notice. That's okay. I notice them.
+          </p>
+          <p>
+            I believe great software is built at the intersection of technical excellence 
+            and genuine empathy for the people who use it.
+          </p>
+          <div class="about-links">
+            <a href="https://github.com/jayaprakashnarayana" target="_blank" class="social-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="https://linkedin.com/in/jayaprakashnarayana" target="_blank" class="social-link">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-dark" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">02 / Skills</span>
+        <h2 class="section-title">Tools of the Trade</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-js"></i></div>
+          <h3>JavaScript / TypeScript</h3>
+          <p>Modern ES2024+, async patterns, type safety</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-react"></i></div>
+          <h3>React / Next.js</h3>
+          <p>Component architecture, SSR, state management</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+          <h3>Node.js / APIs</h3>
+          <p>REST, GraphQL, microservices, Express/Fastify</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases</h3>
+          <p>PostgreSQL, MongoDB, Redis, query optimization</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-python"></i></div>
+          <h3>Python</h3>
+          <p>Scripting, automation, data processing, Flask</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon"><i class="fab fa-docker"></i></div>
+          <h3>DevOps / Cloud</h3>
+          <p>Docker, CI/CD, GitHub Actions, AWS basics</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03 / Projects</span>
+        <h2 class="section-title">Things I've Built</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card featured">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-layer-group"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Project Alpha</h3>
+          <p>A full-stack web application with real-time features, built with React, Node.js, and WebSockets. Handles thousands of concurrent connections gracefully.</p>
+          <div class="project-tags">
+            <span>React</span><span>Node.js</span><span>WebSockets</span><span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-robot"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Automation Suite</h3>
+          <p>Python-powered automation toolkit that reduced manual processes by 70% across several workflows.</p>
+          <div class="project-tags">
+            <span>Python</span><span>FastAPI</span><span>Redis</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-chart-line"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Analytics Dashboard</h3>
+          <p>Real-time analytics dashboard with beautiful data visualizations and customizable widgets.</p>
+          <div class="project-tags">
+            <span>Next.js</span><span>D3.js</span><span>MongoDB</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-top">
+            <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
+            <div class="project-links">
+              <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+              <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+          <h3>Mobile-First PWA</h3>
+          <p>Progressive web app with offline support, push notifications, and native-like UX on mobile devices.</p>
+          <div class="project-tags">
+            <span>PWA</span><span>Service Workers</span><span>TypeScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-dark" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-desc">Have a project in mind, or just want to say hello? My inbox is always open.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:jayaprakashnarayana@example.com">jayaprakashnarayana@example.com</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/jayaprakashnarayana" target="_blank">github.com/jayaprakashnarayana</a>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://linkedin.com/in/jayaprakashnarayana" target="_blank">linkedin.com/in/jayaprakashnarayana</a>
+          </div>
+        </div>
+        <a href="mailto:jayaprakashnarayana@example.com" class="btn btn-primary btn-large">
+          <i class="fas fa-paper-plane"></i> Send a Message
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; Built by <strong>JayaPrakashNarayana Naguboina</strong></p>
+      <p class="footer-sub">© 2026 · Made with <span class="heart">♥</span> and too much coffee</p>
+    </div>
+  </footer>
+
+  <script>
+    // Smooth scroll + nav active state
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        document.querySelector(a.getAttribute('href'))?.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Mobile nav toggle
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.nav-links').classList.toggle('open');
+    });
+
+    // Animate skill bars on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) e.target.classList.add('animate');
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.skill-fill').forEach(el => observer.observe(el));
+
+    // Animate cards on scroll
+    const cardObserver = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('visible'), i * 100);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.skill-card, .project-card').forEach(el => {
+      el.classList.add('fade-in');
+      cardObserver.observe(el);
+    });
+  </script>
+</body>
+</html>
